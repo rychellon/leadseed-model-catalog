@@ -380,6 +380,129 @@
             "output_path": "outputs[0]"
           }
         }
+      },
+      "mai-image-2.7-edit": {
+        "best_for": "Microsoft MAI-Image-2.7 edit (2026-11). #1 on the Artificial Analysis image-editing board on 2026-11-17. Takes up to 5 reference images (e.g. 3 face angles + 1 composition reference). Candidate for identity-preserving compositions; compare against nano-banana-pro-edit before adopting.",
+        "supports_image_input": true,
+        "providers": {
+          "fal": {
+            "id": "microsoft/mai-image-2.7/edit",
+            "unit_price_usd": null,
+            "price_unit": "tokens",
+            "price_note": "Token-billed: $5/M text input, $8/M image input, $34/M image output. Fal's own example: 1,024 input + 1,024 output image tokens = $0.043. Reference images add input tokens, so a 2K edit with 4 refs costs more; the pricing API only returns '1 unit'.",
+            "price_last_verified": "2026-11-22",
+            "price_source": "https://fal.ai/models/microsoft/mai-image-2.7/edit",
+            "supports": [
+              "prompt",
+              "aspect_ratio",
+              "resolution"
+            ],
+            "ref_arg": "image_urls",
+            "ref_kind": "list",
+            "size_arg": "image_size",
+            "aspect_ratio_sizes": {
+              "1:1": {
+                "width": 2048,
+                "height": 2048
+              },
+              "4:5": {
+                "width": 1792,
+                "height": 2240
+              },
+              "3:4": {
+                "width": 1536,
+                "height": 2048
+              },
+              "9:16": {
+                "width": 1152,
+                "height": 2048
+              },
+              "16:9": {
+                "width": 2048,
+                "height": 1152
+              },
+              "4:3": {
+                "width": 2048,
+                "height": 1536
+              },
+              "5:4": {
+                "width": 2240,
+                "height": 1792
+              }
+            },
+            "resolution_values": [
+              "1K",
+              "2K"
+            ],
+            "reference_allowance_note": "Up to 5 image_urls.",
+            "default_args": {
+              "output_format": "png",
+              "resolution": "2K"
+            },
+            "output_path": "images[0].url",
+            "max_ref_images": 5
+          }
+        }
+      },
+      "gpt-image-2.6-edit": {
+        "best_for": "OpenAI GPT-Image-2.6 'sunburst' edit (2026-11). Leads the Arena human-vote board; strongest text rendering inside the image. Up to 16 reference images. Candidate for identity-preserving compositions with in-scene text; compare against nano-banana-pro-edit before adopting.",
+        "supports_image_input": true,
+        "providers": {
+          "fal": {
+            "id": "openai/gpt-image-2.6/sunburst/edit",
+            "unit_price_usd": null,
+            "price_unit": "tokens",
+            "price_note": "Token-billed at quality 'high' (default): output alone ~$0.075 at 1536x1536 and ~$0.107 at 2048x2048, plus $8/M image input tokens for each reference and $5/M text input. 'xhigh'/'max' cost ~1.8x/4x. The pricing API only returns '1 unit'.",
+            "price_last_verified": "2026-11-22",
+            "price_source": "https://fal.ai/models/openai/gpt-image-2.6/sunburst/edit",
+            "supports": [
+              "prompt",
+              "aspect_ratio",
+              "num_images"
+            ],
+            "ref_arg": "image_urls",
+            "ref_kind": "list",
+            "size_arg": "image_size",
+            "aspect_ratio_sizes": {
+              "1:1": {
+                "width": 2048,
+                "height": 2048
+              },
+              "4:5": {
+                "width": 1792,
+                "height": 2240
+              },
+              "3:4": {
+                "width": 1536,
+                "height": 2048
+              },
+              "9:16": {
+                "width": 1152,
+                "height": 2048
+              },
+              "16:9": {
+                "width": 2048,
+                "height": 1152
+              },
+              "4:3": {
+                "width": 2048,
+                "height": 1536
+              },
+              "5:4": {
+                "width": 2240,
+                "height": 1792
+              }
+            },
+            "reference_allowance_note": "Up to 16 image_urls.",
+            "default_args": {
+              "quality": "high",
+              "output_format": "png",
+              "num_images": 1
+            },
+            "output_path": "images[0].url",
+            "max_ref_images": 16
+          }
+        }
       }
     }
   }
