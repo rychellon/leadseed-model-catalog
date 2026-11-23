@@ -10,7 +10,7 @@
           "fal": {
             "id": "fal-ai/nano-banana-pro",
             "unit_price_usd": 0.15,
-            "price_last_verified": "2026-08-11",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "aspect_ratio",
@@ -67,7 +67,7 @@
           "fal": {
             "id": "fal-ai/nano-banana-pro/edit",
             "unit_price_usd": 0.15,
-            "price_last_verified": "2026-08-11",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "aspect_ratio",
@@ -130,7 +130,7 @@
           "fal": {
             "id": "fal-ai/nano-banana-2",
             "unit_price_usd": 0.08,
-            "price_last_verified": "2026-08-11",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "aspect_ratio",
@@ -186,7 +186,7 @@
           "fal": {
             "id": "fal-ai/nano-banana-2/edit",
             "unit_price_usd": 0.08,
-            "price_last_verified": "2026-08-11",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "aspect_ratio",
@@ -233,7 +233,7 @@
           "fal": {
             "id": "fal-ai/nano-banana",
             "unit_price_usd": 0.0398,
-            "price_last_verified": "2026-08-11",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "aspect_ratio",
@@ -282,7 +282,7 @@
           "fal": {
             "id": "fal-ai/nano-banana/edit",
             "unit_price_usd": 0.0398,
-            "price_last_verified": "2026-08-11",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "aspect_ratio",
@@ -338,7 +338,7 @@
             "id": "fal-ai/gpt-image-2",
             "unit_price_usd": 1,
             "price_unit": "units",
-            "price_last_verified": "2026-08-11",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "num_images"
@@ -387,10 +387,10 @@
         "providers": {
           "fal": {
             "id": "microsoft/mai-image-2.7/edit",
-            "unit_price_usd": null,
+            "unit_price_usd": 1,
             "price_unit": "tokens",
             "price_note": "Token-billed: $5/M text input, $8/M image input, $34/M image output. Fal's own example: 1,024 input + 1,024 output image tokens = $0.043. Reference images add input tokens, so a 2K edit with 4 refs costs more; the pricing API only returns '1 unit'.",
-            "price_last_verified": "2026-11-22",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/microsoft/mai-image-2.7/edit",
             "supports": [
               "prompt",
@@ -450,10 +450,10 @@
         "providers": {
           "fal": {
             "id": "openai/gpt-image-2.6/sunburst/edit",
-            "unit_price_usd": null,
+            "unit_price_usd": 1,
             "price_unit": "tokens",
             "price_note": "Token-billed at quality 'high' (default): output alone ~$0.075 at 1536x1536 and ~$0.107 at 2048x2048, plus $8/M image input tokens for each reference and $5/M text input. 'xhigh'/'max' cost ~1.8x/4x. The pricing API only returns '1 unit'.",
-            "price_last_verified": "2026-11-22",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/openai/gpt-image-2.6/sunburst/edit",
             "supports": [
               "prompt",
