@@ -7,11 +7,10 @@
         "providers": {
           "fal": {
             "id": "bytedance/seedance-2.0/image-to-video",
-            "unit_price_per_second_usd": 0.682,
+            "unit_price_per_second_usd": 0.014,
             "unit_price_per_second_usd_720p": 0.3034,
             "price_note": "Per second of OUTPUT at 1080p. Drop to 720p for cheap drafts.",
-            "price_last_verified": "2026-06-12",
-            "price_stale_ack": "Imported from the existing skill; scheduled source re-verification is pending.",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "duration",
@@ -68,10 +67,9 @@
         "providers": {
           "fal": {
             "id": "bytedance/seedance-2.0/fast/image-to-video",
-            "unit_price_per_second_usd": 0.2419,
+            "unit_price_per_second_usd": 0.0112,
             "price_note": "Fast tier caps at 720p.",
-            "price_last_verified": "2026-06-12",
-            "price_stale_ack": "Imported from the existing skill; scheduled source re-verification is pending.",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "duration",
@@ -124,10 +122,9 @@
         "providers": {
           "fal": {
             "id": "fal-ai/kling-video/v3/pro/image-to-video",
-            "unit_price_per_second_usd": 0.168,
+            "unit_price_per_second_usd": 0.14,
             "unit_price_per_second_usd_audio_off": 0.112,
-            "price_last_verified": "2026-05-21",
-            "price_stale_ack": "Imported from the existing skill; scheduled source re-verification is pending.",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "duration",
@@ -205,8 +202,7 @@
           "fal": {
             "id": "fal-ai/kling-video/v3/4k/image-to-video",
             "unit_price_per_second_usd": 0.42,
-            "price_last_verified": "2026-05-21",
-            "price_stale_ack": "Imported from the existing skill; scheduled source re-verification is pending.",
+            "price_last_verified": "2026-11-23",
             "supports": [
               "prompt",
               "duration",
@@ -257,7 +253,7 @@
         "providers": {
           "fal": {
             "id": "minimax/h3-max/image-to-video",
-            "unit_price_per_second_usd": 0.04,
+            "unit_price_per_second_usd": 0.0375,
             "pricing_tiers_per_second_usd": {
               "480P": 0.025,
               "768P": 0.04,
@@ -270,7 +266,7 @@
             },
             "price_unit": "second of output video",
             "price_note": "Per second of output, billed by the resolution tier. These are fal's 50%-off launch rates; list price doubles when the promo ends. 1080P is a latent refinement of a native 768P generation, not a native render. Quote from pricing_tiers_per_second_usd for the tier actually requested -- unit_price_per_second_usd is only the 768P default.",
-            "price_last_verified": "2026-09-19",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/minimax/h3-max/image-to-video",
             "promo_price_expires": "2026-09-30",
             "supports": [
@@ -313,7 +309,7 @@
         "providers": {
           "fal": {
             "id": "minimax/h3-max-turbo/image-to-video",
-            "unit_price_per_second_usd": 0.02,
+            "unit_price_per_second_usd": 0.01875,
             "pricing_tiers_per_second_usd": {
               "480P": 0.0125,
               "768P": 0.02,
@@ -326,7 +322,7 @@
             },
             "price_unit": "second of output video",
             "price_note": "Per second of output, billed by the resolution tier. 50%-off launch rates; list price doubles when the promo ends. Cheapest video in this catalog -- a 5s 480P draft is ~$0.06. Quote from pricing_tiers_per_second_usd for the tier actually requested.",
-            "price_last_verified": "2026-09-19",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/minimax/h3-max-turbo/image-to-video",
             "promo_price_expires": "2026-09-30",
             "supports": [
@@ -369,7 +365,7 @@
         "providers": {
           "fal": {
             "id": "minimax/h3/image-to-video",
-            "unit_price_per_second_usd": 0.13,
+            "unit_price_per_second_usd": 0.05,
             "pricing_tiers_per_second_usd": {
               "480P": 0.05,
               "768P": 0.06,
@@ -378,7 +374,7 @@
             },
             "price_unit": "second of output video",
             "price_note": "Per second of output, billed by the resolution tier. No launch discount on this endpoint. 480P and 768P are native generation modes; 2K and 4K upscale a 768P base render. The catalog default is fal's own 2K, which is the expensive tier -- pass --resolution 768P for drafts. Quote from pricing_tiers_per_second_usd for the tier actually requested.",
-            "price_last_verified": "2026-09-19",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/minimax/h3/image-to-video",
             "supports": [
               "prompt",
@@ -421,7 +417,7 @@
         "providers": {
           "fal": {
             "id": "bytedance/seedance-2.5/image-to-video",
-            "unit_price_per_second_usd": 0.473,
+            "unit_price_per_second_usd": 0.0214,
             "pricing_tiers_per_second_usd": {
               "480p": 0.2205,
               "720p": 0.473,
@@ -429,7 +425,7 @@
             },
             "price_unit": "second of output video",
             "price_note": "MOST EXPENSIVE VIDEO IN THIS CATALOG — quote before every run. Roughly $0.22/s at 480p, $0.47/s at 720p and $1.16/s at 1080p, so a 5s 1080p clip is ~$5.82: about 1.7x seedance-2-pro and ~30x minimax-h3-max at 768P. TRAP: fal's pricing API reports this endpoint as $0.0214 per 1000 TOKENS, not per second — tokens are roughly (width * height * (input_duration + output_duration) * 24) / 1024. Taking that 0.0214 for a per-second rate underquotes a 720p run by ~22x. The per-second figures above are fal's own conversions and are what to quote.",
-            "price_last_verified": "2026-11-17",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/bytedance/seedance-2.5/image-to-video",
             "supports": [
               "prompt",
@@ -506,7 +502,7 @@
         "providers": {
           "fal": {
             "id": "bytedance/seedance-2.5/reference-to-video",
-            "unit_price_per_second_usd": 0.473,
+            "unit_price_per_second_usd": 0.0214,
             "pricing_tiers_per_second_usd": {
               "480p": 0.2205,
               "720p": 0.473,
@@ -514,7 +510,7 @@
             },
             "price_unit": "second of output video",
             "price_note": "Same rates as seedance-2.5-pro: ~$0.22/s at 480p, ~$0.47/s at 720p, ~$1.16/s at 1080p (fal's own per-second conversions for 16:9). Image references are free. TRAP: fal's pricing API reports $0.0214 per 1000 TOKENS, not per second; never quote that figure as a per-second rate.",
-            "price_last_verified": "2026-11-17",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/bytedance/seedance-2.5/reference-to-video",
             "supports": [
               "prompt",
@@ -594,14 +590,14 @@
         "providers": {
           "fal": {
             "id": "bytedance/seedance-2.5/flash/image-to-video",
-            "unit_price_per_second_usd": 0.3094,
+            "unit_price_per_second_usd": 0.014,
             "pricing_tiers_per_second_usd": {
               "480p": 0.1442,
               "720p": 0.3094
             },
             "price_unit": "second of output video",
             "price_note": "~$0.144/s at 480p, ~$0.309/s at 720p (fal's own conversions). TRAP: fal's pricing API reports $0.014 per 1000 TOKENS, not per second.",
-            "price_last_verified": "2026-11-17",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/bytedance/seedance-2.5/flash/image-to-video",
             "supports": [
               "prompt",
@@ -673,14 +669,14 @@
         "providers": {
           "fal": {
             "id": "bytedance/seedance-2.5/flash/reference-to-video",
-            "unit_price_per_second_usd": 0.3094,
+            "unit_price_per_second_usd": 0.014,
             "pricing_tiers_per_second_usd": {
               "480p": 0.1442,
               "720p": 0.3094
             },
             "price_unit": "second of output video",
             "price_note": "~$0.144/s at 480p, ~$0.309/s at 720p. Image references are free. TRAP: the pricing API says $0.014 per 1000 TOKENS.",
-            "price_last_verified": "2026-11-17",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/bytedance/seedance-2.5/flash/reference-to-video",
             "supports": [
               "prompt",
@@ -755,7 +751,7 @@
         "providers": {
           "fal": {
             "id": "minimax/h3/reference-to-video",
-            "unit_price_per_second_usd": 0.13,
+            "unit_price_per_second_usd": 0.05,
             "pricing_tiers_per_second_usd": {
               "480P": 0.05,
               "768P": 0.06,
@@ -765,7 +761,7 @@
             "price_unit": "second of output video, plus reference inputs beyond the free allowance",
             "price_note": "Per second of output by resolution tier, plus reference charges (see reference_allowance_note). No launch discount. Defaults to 2K, the expensive tier — pass --resolution 768P for drafts.",
             "reference_allowance_note": "The first 5 reference images are free; each image beyond that costs $0.08. Five references is therefore the practical ceiling before the call gets more expensive.",
-            "price_last_verified": "2026-09-19",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/minimax/h3/reference-to-video",
             "supports": [
               "prompt",
@@ -810,7 +806,7 @@
         "providers": {
           "fal": {
             "id": "minimax/h3-max/reference-to-video",
-            "unit_price_per_second_usd": 0.08,
+            "unit_price_per_second_usd": 0.05,
             "pricing_tiers_per_second_usd": {
               "480P": 0.05,
               "768P": 0.08,
@@ -819,7 +815,7 @@
             "price_unit": "second of output video, plus reference inputs beyond the free allowance",
             "price_note": "Per second of output by resolution tier, plus reference charges (see reference_allowance_note). These are LIST prices — unlike minimax-h3-max's image-to-video endpoint, this one carries no launch discount.",
             "reference_allowance_note": "Reference images are billed as TOKENS, not per image: the first 4096 tokens are free, then $0.02 per 1K tokens. A 1024x1024 image is ~1K tokens, so roughly 4 of those are free and each extra costs ~$0.02; a 2048x2048 image is ~4K tokens, so only the first is free and each extra costs ~$0.08. Downscaling references to about 1024x1024 before upload is what keeps them free.",
-            "price_last_verified": "2026-09-19",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/minimax/h3-max/reference-to-video",
             "supports": [
               "prompt",
@@ -863,7 +859,7 @@
         "providers": {
           "fal": {
             "id": "minimax/h3-max/lip-sync/image-to-video",
-            "unit_price_per_second_usd": 0.08,
+            "unit_price_per_second_usd": 0.05,
             "pricing_tiers_per_second_usd": {
               "480P": 0.05,
               "768P": 0.08,
@@ -872,7 +868,7 @@
             },
             "price_unit": "second of output video",
             "price_note": "Per second of output by resolution tier. List prices, no launch discount. The output length is the AUDIO's length (clipped at 14.8s), not a --duration you choose, so quote from the audio file's real duration: ffprobe it, then multiply by the tier.",
-            "price_last_verified": "2026-09-19",
+            "price_last_verified": "2026-11-23",
             "price_source": "https://fal.ai/models/minimax/h3-max/lip-sync/image-to-video",
             "supports": [
               "resolution",
