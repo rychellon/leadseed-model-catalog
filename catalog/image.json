@@ -122,6 +122,128 @@
           }
         }
       },
+      "nano-banana-3": {
+        "best_for": "Google Nano Banana 3 (2026-12). Newest Nano Banana and the cheapest 1K here: $0.02 on Kie, half of nano-banana-2. Up to 8K, strong text rendering. Defaults to 1K; pass --resolution 2K or higher when the deliverable needs it. TEXT-TO-IMAGE ONLY — auto-switches to nano-banana-3-edit when --input-image is passed.",
+        "supports_image_input": false,
+        "edit_variant": "nano-banana-3-edit",
+        "providers": {
+          "fal": {
+            "id": "google/nano-banana-3",
+            "unit_price_usd": 0.0413,
+            "price_unit": "tokens",
+            "price_note": "Token-billed: $1.764/M input, $8.823/M text+reasoning output, $35.294/M image output. unit_price_usd is an estimate for one 1K image, from Fal's own usage example (1,120 image + 200 text tokens = $0.0413); higher resolutions, references and thinking cost more. The pricing API only returns '1 unit', so do not let the weekly refresh overwrite this.",
+            "price_last_verified": "2026-12-26",
+            "price_source": "https://fal.ai/models/google/nano-banana-3",
+            "supports": [
+              "prompt",
+              "aspect_ratio",
+              "resolution",
+              "num_images",
+              "seed"
+            ],
+            "resolution_values": [
+              "1K",
+              "2K",
+              "4K",
+              "8K"
+            ],
+            "default_args": {
+              "aspect_ratio": "16:9",
+              "resolution": "1K",
+              "num_images": 1,
+              "output_format": "png"
+            },
+            "output_path": "images[0].url"
+          },
+          "kie": {
+            "id": "nano-banana-3",
+            "unit_price_usd": 0.02,
+            "price_last_verified": "2026-12-26",
+            "price_source": "https://kie.ai/nano-banana-3",
+            "price_note": "1K price; Kie lists 2K at $0.03, 4K at $0.045 and 8K at $0.09.",
+            "supports": [
+              "prompt",
+              "aspect_ratio",
+              "resolution"
+            ],
+            "resolution_values": [
+              "1K",
+              "2K",
+              "4K",
+              "8K"
+            ],
+            "default_args": {
+              "aspect_ratio": "16:9",
+              "resolution": "1K",
+              "output_format": "png"
+            },
+            "output_path": "outputs[0]"
+          }
+        }
+      },
+      "nano-banana-3-edit": {
+        "best_for": "Edit variant of Nano Banana 3. Reference images for identity, style and composition; up to 14 on Kie. Used automatically when --input-image is passed with nano-banana-3.",
+        "supports_image_input": true,
+        "providers": {
+          "fal": {
+            "id": "google/nano-banana-3/edit",
+            "unit_price_usd": 0.0413,
+            "price_unit": "tokens",
+            "price_note": "Token-billed: $1.764/M input, $8.823/M text+reasoning output, $35.294/M image output. unit_price_usd is an estimate for one 1K image, from Fal's own usage example (1,120 image + 200 text tokens = $0.0413); higher resolutions, references and thinking cost more. The pricing API only returns '1 unit', so do not let the weekly refresh overwrite this.",
+            "price_last_verified": "2026-12-26",
+            "price_source": "https://fal.ai/models/google/nano-banana-3/edit",
+            "supports": [
+              "prompt",
+              "aspect_ratio",
+              "resolution",
+              "num_images",
+              "seed"
+            ],
+            "ref_arg": "image_urls",
+            "ref_kind": "list",
+            "resolution_values": [
+              "1K",
+              "2K",
+              "4K",
+              "8K"
+            ],
+            "default_args": {
+              "aspect_ratio": "1:1",
+              "resolution": "1K",
+              "num_images": 1,
+              "output_format": "png"
+            },
+            "output_path": "images[0].url"
+          },
+          "kie": {
+            "id": "nano-banana-3",
+            "unit_price_usd": 0.02,
+            "price_last_verified": "2026-12-26",
+            "price_source": "https://kie.ai/nano-banana-3",
+            "price_note": "1K price; Kie lists 2K at $0.03, 4K at $0.045 and 8K at $0.09.",
+            "supports": [
+              "prompt",
+              "aspect_ratio",
+              "resolution"
+            ],
+            "ref_arg": "image_input",
+            "ref_kind": "list",
+            "max_ref_images": 14,
+            "resolution_values": [
+              "1K",
+              "2K",
+              "4K",
+              "8K"
+            ],
+            "default_args": {
+              "aspect_ratio": "1:1",
+              "resolution": "1K",
+              "output_format": "png"
+            },
+            "output_path": "outputs[0]"
+          }
+        }
+      },
       "nano-banana-2": {
         "best_for": "Gemini Flash Image architecture. Faster and cheaper than Nano Banana Pro. Accurate text rendering, character consistency for up to 5 people. TEXT-TO-IMAGE ONLY.",
         "supports_image_input": false,
