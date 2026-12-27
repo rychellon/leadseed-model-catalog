@@ -88,6 +88,8 @@ function applyFalPrices(prices) {
     const section = Object.values(value)[0];
     for (const model of Object.values(section.models)) {
       const provider = model.providers?.fal;
+      // A token billing-unit rate is not a per-image estimate; preserve manual pricing and its verification metadata.
+      if (provider?.price_unit === "tokens") continue;
       const price = provider && prices.get(provider.id);
       if (typeof price !== "number") continue;
       const field = Object.hasOwn(provider, "unit_price_per_second_usd")
